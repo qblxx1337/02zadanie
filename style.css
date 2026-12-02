@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box
 }
 
 body {
@@ -9,7 +10,7 @@ body {
 }
 
 header {
-    max-width: 1000px;
+    max-width: 1200px;
     margin: 30px auto 10px;
     display: flex;
     justify-content: space-between;
@@ -19,16 +20,345 @@ header {
     border-bottom: 1px solid rgb(229, 231, 235);
 }
 
+.block-links {
+    display: flex;
+    gap: 20px;
+}
+
 .links {
     border: 1px solid rgb(209, 213, 219);
-    padding: 10px;
+    padding: 10px 20px;
     border-radius: 5px;
+    background-color: white;
     text-decoration: none;
     color: black;
+    transition: all 0.2s linear;
+
+}
+
+.links:hover {
+    background-color: rgb(240, 240, 240);
 }
 
 header>h1 {
+    margin-left: ;
     color: rgb(44, 62, 80);
     font-size: 28px;
     font-weight: bold;
+}
+
+
+nav {
+    max-width: 1200px;
+    margin: 10px auto;
+    background-color: #fff;
+}
+
+.nav-links-block {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 45px;
+    text-align: center;
+    justify-content: center;
+}
+
+.nav-links {
+    padding: 20px 15px;
+    text-decoration: none;
+    color: rgb(77, 75, 75);
+    transition: all 0.1s linear;
+
+}
+
+
+.nav-links.active {
+    color: rgb(44, 62, 80);
+    font-weight: bold;
+    border-bottom: 3px solid rgb(52 152 218);
+}
+
+.nav-links:hover {
+    color: rgb(44, 42, 42);
+}
+
+section {
+    max-width: 1200px;
+    margin: 25px auto;
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+}
+
+main {
+    display: grid;
+    width: 90%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+article {
+    border-radius: 10px;
+    background-color: white;
+    position: relative;
+    box-shadow: 0 0px 10px rgba(128, 128, 128, 0.322);
+    transition: all 0.1s linear;
+}
+
+article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 10px rgba(128, 128, 128, 0.342);
+}
+.img {
+    background-color: rgb(241, 234, 234);
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.discount {
+    position: absolute;
+    right: 20px;
+    top: 3px;
+    padding: 5px 10px;
+    color: white;
+    background-color: red;
+    border-radius: 5px;
+}
+
+.categories {
+    margin: 15px 0 0 10px;
+    color: gray;
+    font-size: 12px;
+}
+
+article>p {
+    margin: 15px 0 0 10px;
+
+}
+
+.block-cost {
+    margin: 15px 0 0 10px;
+    display: flex;
+    gap: 5px;
+}
+
+.cost-old {
+    text-decoration: line-through;
+    font-size: 12px;
+    color: gray;
+}
+
+.cost {
+    font-weight: bold;
+    color: rgb(44, 62, 80);
+}
+
+.rating {
+    margin: 10px 0 0 10px;
+    color: orange;
+}
+
+.add-to-cart {
+    display: block;
+    width: calc(90% - 15px);
+    margin: 20px auto;
+    padding: 7px 15px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    color: white;
+    transition: all 0.1s linear;
+    background-color: rgb(52 152 219);
+}
+.add-to-cart:hover {
+    background-color: rgb(36, 106, 153);
+}
+
+
+aside {
+    width: 250px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px 20px;
+    box-shadow: 0 0 5px lightgray;
+}
+
+h2 {
+    color: rgb(44, 62, 80);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: rgb(44, 62, 80);
+}
+
+form>div {
+    margin: 20px 0 20px 0;
+}
+
+#range {
+    width: 100%;
+    display: flex;
+    justify-self: center;
+}
+
+.price-range {
+    margin: 10px 0 20px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.price-range>p {
+    color: gray;
+    font-size: 12px;
+}
+
+label {
+    color: rgb(54, 51, 51);
+    font-size: 15px;
+}
+
+.btns {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#submit {
+    background-color: rgb(52 152 219);
+    padding: 10px calc(150px / 2 - 35px);
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+
+#reset {
+    padding: 10px calc(150px / 2 - 40px);
+    border: none;
+    border-radius: 5px;
+    color: rgb(54, 51, 51);
+    background-color: rgb(206, 206, 206);
+}
+
+footer {
+    max-width: 1200px;
+    margin: 20px auto 20px;
+    background-color: white;
+    border-top: 1px solid rgb(206, 206, 206);
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    border-bottom: 1px solid rgb(224, 224, 224);
+}
+
+.footer-links>div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(51, 51, 51);
+    margin: 0 0 6px 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    font-size: 14px;
+    color: rgb(136, 136, 136);
+    transition: all 0.1s linear;
+}
+
+.footer-links a:hover{
+    color: lightblue;
+}
+
+footer>p {
+    text-align: center;
+    font-size: 14px;
+    color: rgb(136, 136, 136);
+    margin: 0 auto;
+    padding: 30px;
+}
+
+.left {
+    background-color: rgb(52 152 219);
+    text-align: center;
+    align-content: center;
+    color: white;
+    display: none;
+}
+
+
+@media (max-width: 1400px) {
+    header, section, footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    nav {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header>h1 {
+        margin-left: 10px;
+    }
+}
+
+@media (max-width: 1000px) {
+    section {
+        gap: 20px;
+    }
+
+    main {
+        width: 100%;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .left {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    aside {
+        display: none;
+    }
+}
+
+@media (max-width: 830px) {
+    .nav-links-block {
+        gap: 15px;
+    }
+
+    main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 630px) {
+    main {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .footer-links {
+        grid: repeat(3, 1fr) / 1fr;
+    }
 }
